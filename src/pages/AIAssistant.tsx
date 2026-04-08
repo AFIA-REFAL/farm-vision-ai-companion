@@ -149,11 +149,7 @@ const AIAssistant = () => {
         speakText(aiContent);
       }
     } catch (error: any) {
-      toast({
-        title: "Error",
-        description: error.message,
-        variant: "destructive",
-      });
+      console.error('AI Assistant error:', error.message);
     } finally {
       setIsLoading(false);
     }
