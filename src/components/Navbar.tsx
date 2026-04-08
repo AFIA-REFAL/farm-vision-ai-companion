@@ -1,6 +1,10 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+<<<<<<< HEAD
 import { Menu, X, LogOut } from "lucide-react";
+=======
+import { Menu, X, Sprout, LogOut } from "lucide-react";
+>>>>>>> 4a0f992e8a8673029b615cc7359bf5164b0d5661
 import { Button } from "@/components/ui/button";
 import { LanguageSelector } from "./LanguageSelector";
 import { useAuth } from "@/hooks/useAuth";
@@ -32,11 +36,15 @@ const Navbar = () => {
           <Link to="/" className="flex items-center gap-3 group">
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-primary blur-xl opacity-0 group-hover:opacity-60 transition-opacity duration-300" />
+<<<<<<< HEAD
               <img 
                 src="/FV logo.jpeg" 
                 alt="FarmVision Logo" 
                 className="h-9 w-9 transition-all group-hover:scale-110 group-hover:rotate-12 relative z-10 drop-shadow-lg rounded" 
               />
+=======
+              <Sprout className="h-9 w-9 text-primary transition-all group-hover:scale-110 group-hover:rotate-12 relative z-10 drop-shadow-lg" />
+>>>>>>> 4a0f992e8a8673029b615cc7359bf5164b0d5661
             </div>
             <span className="font-heading text-2xl font-bold text-gradient-primary group-hover:scale-105 transition-transform">
               FarmVision
