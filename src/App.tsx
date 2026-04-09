@@ -12,6 +12,11 @@ import FarmMap from "./pages/FarmMap";
 import Community from "./pages/Community";
 import YieldPrediction from "./pages/YieldPrediction";
 import Marketplace from "./pages/Marketplace";
+import SustainabilityLanding from "./pages/SustainabilityLanding";
+import SustainabilityDashboard from "./pages/SustainabilityDashboard";
+import SustainabilityInsights from "./pages/SustainabilityInsights";
+import SustainabilityScore from "./pages/SustainabilityScore";
+import FutureScope from "./pages/FutureScope";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -32,6 +37,11 @@ const App = () => (
           <Route path="/community" element={<Community />} />
           <Route path="/yield-prediction" element={<YieldPrediction />} />
           <Route path="/marketplace" element={<Marketplace />} />
+          <Route path="/sustainability" element={<SustainabilityLanding />} />
+          <Route path="/sustainability/dashboard" element={<SustainabilityDashboard />} />
+          <Route path="/sustainability/insights" element={<SustainabilityInsights />} />
+          <Route path="/sustainability/score" element={<SustainabilityScore />} />
+          <Route path="/sustainability/future" element={<FutureScope />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
