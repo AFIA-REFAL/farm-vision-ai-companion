@@ -1,73 +1,63 @@
+# 🌾 FarmVision – AI-Powered Smart Farming Assistant
 
+A multilingual, AI-powered web app that helps farmers detect crop diseases, track weather, map their farms and sell produce, all in one place.
 
-## Project info
+## 🚀 Live Demo
 
-**URL**: https://lovable.dev/projects/12c250f5-9330-468e-8586-824bb73e320e
+**[https://farm-vision-ai-companion.vercel.app](https://farm-vision-ai-companion.vercel.app/)**
 
-## How can I edit this code?
+## 📖 Overview
 
-There are several ways of editing your application.
+FarmVision is a smart farming companion built to put modern agri-tech in farmers' hands. Users can upload a photo of a crop to detect plant diseases, get weather alerts, manage their farm on a map, and trade through a built-in marketplace, in their own language.
 
-**Use Lovable**
+## ✨ Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/12c250f5-9330-468e-8586-824bb73e320e) and start prompting.
+- 🌿 **Crop Disease Detection:** upload a plant image and get an AI-based disease prediction
+- 🌐 **Multilingual Support:** accessible to farmers across languages
+- ⛈️ **Weather Alerts:** stay informed about conditions that affect your crops
+- 🗺️ **Farm Mapping:** view and manage your farm land
+- 🛒 **Smart Marketplace:** connect with buyers and sell produce
+- 📱 **Responsive UI:** works on mobile, tablet and desktop
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🛠️ Tech Stack
 
-**Use your preferred IDE**
+| Layer | Technology |
+|-------|------------|
+| Framework | React, Vite |
+| Language | TypeScript |
+| UI | shadcn-ui, Tailwind CSS |
+| Deployment | Vercel |
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## ⚙️ Getting Started
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+**Prerequisites:** Node.js and npm ([install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating))
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# 1. Clone the repository
+git clone https://github.com/AFIA-REFAL/Farm_Vision.git
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# 2. Navigate to the project directory
+cd Farm_Vision
 
-# Step 3: Install the necessary dependencies.
+# 3. Install dependencies
 npm i
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4. Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The app will be available at `http://localhost:5173`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🏆 Achievements
 
-**Use GitHub Codespaces**
+- 🥇 **Winner**, Dr. Kalam's Legacy Hackathon 2025
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 🌍 Deployment
 
-## What technologies are used for this project?
+The project is deployed on Vercel: [farm-vision-ai-companion.vercel.app](https://farm-vision-ai-companion.vercel.app/)
 
-This project is built with:
+To deploy your own copy, import the repo into Vercel, keep the default Vite settings, and click **Deploy**.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 👩‍💻 Author
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/12c250f5-9330-468e-8586-824bb73e320e) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+**Afia Refal**, [GitHub](https://github.com/AFIA-REFAL)
