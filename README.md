@@ -25,7 +25,7 @@ FarmVision is a smart farming companion built to put modern agri-tech in farmers
 |-------|------------|
 | Framework | React, Vite |
 | Language | TypeScript |
-| UI | shadcn-ui, Tailwind CSS |
+| UI | Tailwind CSS |
 | Deployment | Vercel |
 
 ## ⚙️ Getting Started
